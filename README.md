@@ -9,8 +9,6 @@
 
 I build AI-powered applications, retrieval systems and business software. My background is full-stack development, so the AI features I work on sit inside real web apps with authentication, databases and APIs, not in isolated notebooks.
 
-Based in Karachi, Pakistan. Open to remote and freelance work.
-
 ## What I build
 
 - AI-powered SaaS applications
@@ -45,7 +43,7 @@ AI concierge for a fictional restaurant. Menu information is embedded, retrieved
 Final-year team project. Answers questions from uploaded documents by text, voice or image. My part: retrieval, embeddings, vector search, prompt construction and the Whisper and BLIP integrations (both are pretrained models, not trained by me). The deployment has expired and the code is not in my public repositories.  
 **Built with:** FastAPI, React, Gemini, ChromaDB
 
-### SpotiFlow
+### Spotify Cloud Data Pipeline
 Serverless data pipeline on AWS: Lambda and CloudWatch pull Spotify data into S3, Snowpipe loads it into Snowflake, and Power BI reads from there.  
 **Built with:** Python, AWS Lambda, S3, Snowflake  
 [Code](https://github.com/ahmeraftab/Spotify-AWS)
@@ -74,9 +72,3 @@ Part of a 30-day Applied AI Engineering plan. These are things I am learning, no
 - n8n workflow automation
 - Evaluating and testing LLM applications
 - Docker, Tailwind CSS and Git workflow, which I am also working to improve
-
-## Connect
-
-- Portfolio: [ahmeraftab.vercel.app](https://ahmeraftab.vercel.app)
-- LinkedIn: [Ahmer Aftab](https://www.linkedin.com/in/ahmer-aftab-945885115/)
-- Projects: [github.com/ahmeraftab](https://github.com/ahmeraftab?tab=repositories)
