@@ -1,84 +1,62 @@
-# Hi, I'm Ahmer Aftab 👋
-
-### Software Engineer | RAG Pipelines & LLM Integration
-
-I build the AI layer of modern products: RAG pipelines, LLM orchestration, and the plumbing that turns a language model into something reliable enough to ship. I pair that with strong full-stack fundamentals, so the AI features I build land inside fast, well-engineered web and mobile apps rather than bolted-on demos. Computer Science graduate of Bahria University, open to remote, on-site, and freelance work.
-
-- 🔭 Currently building AI-native products: multimodal RAG assistants, LLM-powered chatbots, and agentic tools
-- 🌱 Exploring evaluation tooling and agentic workflows on top of production LLM systems
-- 💬 Ask me about RAG pipelines, LLM integration, or full-stack architecture
-- 📄 Full case studies, experience, and a downloadable resume on [my portfolio](https://ahmeraftab.vercel.app/)
-
-## 🛠️ Tech Stack
-
-**AI & LLM**
-
-![RAG Pipelines](https://img.shields.io/badge/RAG_Pipelines-1FE6C4?style=flat-square&logoColor=white&color=1a1a2e&labelColor=1a1a2e)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Vector Embeddings](https://img.shields.io/badge/Vector_Embeddings-1a1a2e?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-1a1a2e?style=flat-square)
-![Whisper STT](https://img.shields.io/badge/Whisper_STT-412991?style=flat-square&logo=openai&logoColor=white)
-![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-
-**Cloud & Data**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-## 📂 Featured Projects
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| **[QuickReply AI](https://github.com/ahmeraftab/quickreply-ai)** · [Live](https://quickreply-ai-blue.vercel.app/) | AI WhatsApp business assistant: full RAG pipeline, live browser demo, real two-way Twilio integration, and an admin analytics dashboard. | Next.js 14, Gemini, RAG, Twilio, TypeScript |
-| **[Bella Cucina](https://github.com/ahmeraftab/bella-cucina)** · [Live](https://bella-cucina-roan.vercel.app/) | Branded AI restaurant concierge with a RAG pipeline, token-by-token streaming, and a filterable menu + admin dashboard. | Next.js 16, Gemini, Vercel AI SDK, TypeScript |
-| **[AI Resume Reviewer](https://github.com/ahmeraftab/ai-resume-reviewer)** · [Live](https://ai-resume-reviewer-gold-theta.vercel.app/) | Upload a PDF resume, get a structured AI review: score, strengths, weaknesses, ATS feedback, and job-match scoring. | FastAPI, Google Gemini, pdfplumber |
-| **[RealEdge](https://github.com/ahmeraftab/Redfin_Pipeline)** | Automated real estate data pipeline turning raw Redfin exports into a structured, query-ready dataset. | Python, AWS, S3 |
-| **[SpotiFlow](https://github.com/ahmeraftab/Spotify-AWS)** | Serverless ETL pipeline: Spotify API → S3 → Snowflake, dashboarded in Power BI, fully event-driven on AWS Lambda. | AWS Lambda, Snowpipe, Python |
-
-More projects, architecture notes, and a full work history are on **[my portfolio](https://ahmeraftab.vercel.app/)**.
-
-## 📊 GitHub Stats
-
 <div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ahmeraftab&theme=dark&hide_border=true&background=0D1117&ring=1FE6C4&fire=1FE6C4&currStreakLabel=1FE6C4" alt="GitHub Streak" />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" alt="Ahmer Aftab, Applied AI Engineer" width="100%">
+  </picture>
 </div>
 
-## 📫 Connect
+## About
 
-<div align="center">
+I build AI-powered applications, retrieval systems and business software. My background is full-stack development, so the AI features I work on sit inside real web apps with authentication, databases and APIs, not in isolated notebooks.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1FE6C4?style=for-the-badge&logo=vercel&logoColor=black)](https://ahmeraftab.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmer-aftab-945885115)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmeraftab02@gmail.com)
+Based in Karachi, Pakistan. Open to remote and freelance work.
 
-</div>
+## What I build
+
+- AI-powered SaaS applications
+- Retrieval-Augmented Generation (RAG) systems
+- LLM-powered assistants and integrations with business software
+- Multi-tenant applications and backend systems
+- Full-stack web and mobile applications
+
+## Featured projects
+
+| Project | What it is | Built with | Links |
+| --- | --- | --- | --- |
+| **QuickReply AI** | WhatsApp business assistant. Answers customer questions from a business's own information using RAG. Includes a browser chat demo, a Twilio webhook and an admin dashboard layout that shows sample data. Solo project. | Next.js, TypeScript, Google Gemini, Twilio | [Code](https://github.com/ahmeraftab/quickreply-ai) · [Live demo](https://quickreply-ai-blue.vercel.app) |
+| **Larch Market** | Multi-vendor marketplace. Buyers configure a product with a live price, sellers manage listings and orders, and an admin approves shops. Gemini suggests listing text from a photo, and the seller chooses what to apply. Solo project. | Next.js, TypeScript, Supabase (Postgres, Auth, Realtime) | [Code](https://github.com/ahmeraftab/mini-marketplace) · [Live demo](https://mini-marketplace-six.vercel.app) |
+| **AI Resume Reviewer** | Upload a PDF resume and get a structured review from Gemini: score, strengths, weaknesses, suggestions and ATS feedback, with optional job-description matching. Solo project. | FastAPI, Python, Google Gemini, pdfplumber | [Code](https://github.com/ahmeraftab/ai-resume-reviewer) · [Live demo](https://ai-resume-reviewer-gold-theta.vercel.app) |
+| **Bella Cucina** | AI concierge for a fictional restaurant. Menu information is embedded, retrieved by similarity and streamed to the guest. Includes a menu page and an admin layout with sample data. Solo project. | Next.js, TypeScript, Vercel AI SDK, Google Gemini | [Code](https://github.com/ahmeraftab/bella-cucina) · [Live demo](https://bella-cucina-roan.vercel.app) |
+| **Multimodal RAG Assistant** | Final-year team project. Answers questions from uploaded documents by text, voice or image. My part: retrieval, embeddings, vector search, prompt construction and the Whisper and BLIP integrations (both are pretrained models, not trained by me). The deployment has expired and the code is not in my public repositories. | FastAPI, React, Gemini, ChromaDB | Team project, no public link |
+| **SpotiFlow** | Serverless data pipeline on AWS: Lambda and CloudWatch pull Spotify data into S3, Snowpipe loads it into Snowflake, and Power BI reads from there. | Python, AWS Lambda, S3, Snowflake | [Code](https://github.com/ahmeraftab/Spotify-AWS) |
+
+The demo apps run on sample data and a fictional business, and the admin dashboards are labelled as sample data.
+
+## Technical stack
+
+**AI and LLMs:** OpenAI API, Google Gemini, RAG, embeddings, vector search, ChromaDB, prompt engineering
+
+**Backend:** Python, FastAPI, Node.js, NestJS, REST APIs
+
+**Frontend:** React, Next.js, React Native, TypeScript, JavaScript
+
+**Databases:** PostgreSQL, SQL, Prisma, Supabase, MySQL, SQL Server
+
+**Cloud and engineering:** AWS (Lambda, S3, EC2, CloudWatch), Jest
+
+## Currently learning
+
+Part of a 30-day Applied AI Engineering plan. These are things I am learning, not things I claim to have shipped:
+
+- LangChain and LangGraph
+- Tool calling and MCP
+- Agentic AI patterns
+- n8n workflow automation
+- Evaluating and testing LLM applications
+- Docker, Tailwind CSS and Git workflow, which I am also working to improve
+
+## Connect
+
+- Portfolio: [ahmeraftab.vercel.app](https://ahmeraftab.vercel.app)
+- LinkedIn: [Ahmer Aftab](https://www.linkedin.com/in/ahmer-aftab-945885115/)
+- Projects: [github.com/ahmeraftab](https://github.com/ahmeraftab?tab=repositories)
