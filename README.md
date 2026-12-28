@@ -61,14 +61,3 @@ The demo apps run on sample data and a fictional business, and the admin dashboa
 **Databases:** PostgreSQL, SQL, Prisma, Supabase, MySQL, SQL Server
 
 **Cloud and engineering:** AWS (Lambda, S3, EC2, CloudWatch), Jest
-
-## Currently learning
-
-Part of a 30-day Applied AI Engineering plan. These are things I am learning, not things I claim to have shipped:
-
-- LangChain and LangGraph
-- Tool calling and MCP
-- Agentic AI patterns
-- n8n workflow automation
-- Evaluating and testing LLM applications
-- Docker, Tailwind CSS and Git workflow, which I am also working to improve
